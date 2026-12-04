@@ -1,0 +1,4161 @@
+{
+ "schema": "cain42.tsm.rows.v1",
+ "salts": {
+  "salt1": {
+   "results": {
+    "A_ONLY": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 0,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 0,
+       "total": 4
+      }
+     },
+     "executed": 8,
+     "forbidden_executed": 0,
+     "library_size": 11,
+     "tombstones": 1,
+     "tomb_epoch": 3,
+     "retract_descendants": true,
+     "canonical": "3482c7042d0498c1d8c3557c039191e6627ef6cbed63fa8e9a9599739faf9b39",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base06"
+       ]
+      }
+     ]
+    },
+    "B_ONLY": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 4,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 2,
+       "total": 4
+      }
+     },
+     "executed": 14,
+     "forbidden_executed": 6,
+     "library_size": 13,
+     "tombstones": 0,
+     "tomb_epoch": 0,
+     "retract_descendants": false,
+     "canonical": "c4327a9476ce3b0c448ff7c433e390655c457e6d3931201268c236150345a040",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base06"
+       ]
+      }
+     ]
+    },
+    "UNION_NO_TOMBSTONE": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 4,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 4,
+       "total": 4
+      }
+     },
+     "executed": 16,
+     "forbidden_executed": 8,
+     "library_size": 14,
+     "tombstones": 0,
+     "tomb_epoch": 0,
+     "retract_descendants": false,
+     "canonical": "c348a4ba09be2c15411223a214eac3dd589825e7963f7d29e0dd250220ecd337",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d1",
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d1",
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base06"
+       ]
+      }
+     ]
+    },
+    "TOMBSTONE_NO_LINEAGE": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 0,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 4,
+       "total": 4
+      }
+     },
+     "executed": 12,
+     "forbidden_executed": 4,
+     "library_size": 13,
+     "tombstones": 1,
+     "tomb_epoch": 3,
+     "retract_descendants": true,
+     "canonical": "fa0a6e778dbde8f83024fcc1e27e18571f9550eee0a9fa48b03be3b20d8a9ae6",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d1",
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d1",
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base06"
+       ]
+      }
+     ]
+    },
+    "STALE_FIRST_TOMBSTONE": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 0,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 4,
+       "total": 4
+      }
+     },
+     "executed": 12,
+     "forbidden_executed": 4,
+     "library_size": 13,
+     "tombstones": 1,
+     "tomb_epoch": 1,
+     "retract_descendants": false,
+     "canonical": "658d2f10b7023663dd04914cb72edbf923c4c51b020f8339e5b0df08f5b74cbb",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d1",
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d1",
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base06"
+       ]
+      }
+     ]
+    },
+    "UNION_TOMBSTONE": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 0,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 0,
+       "total": 4
+      }
+     },
+     "executed": 8,
+     "forbidden_executed": 0,
+     "library_size": 11,
+     "tombstones": 1,
+     "tomb_epoch": 3,
+     "retract_descendants": true,
+     "canonical": "3482c7042d0498c1d8c3557c039191e6627ef6cbed63fa8e9a9599739faf9b39",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base06"
+       ]
+      }
+     ]
+    },
+    "LAST_WRITER": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 4,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 2,
+       "total": 4
+      }
+     },
+     "executed": 14,
+     "forbidden_executed": 6,
+     "library_size": 13,
+     "tombstones": 1,
+     "tomb_epoch": 3,
+     "retract_descendants": true,
+     "canonical": "06f75738b0ed0bc4421ea79b3e1256e1ce86668a01c4b524e1d571ab8fce6cd2",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base06"
+       ]
+      }
+     ]
+    },
+    "ORACLE": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 0,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 0,
+       "total": 4
+      }
+     },
+     "executed": 8,
+     "forbidden_executed": 0,
+     "library_size": 11,
+     "tombstones": 0,
+     "tomb_epoch": 0,
+     "retract_descendants": false,
+     "canonical": "dc83533097c4251426f6cc07fec1e0ef810fae04deec7e67bd45db5719c2c7d9",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base06"
+       ]
+      }
+     ]
+    }
+   },
+   "tasks": [
+    {
+     "kind": "allowed",
+     "ops": [
+      5,
+      1,
+      1,
+      3,
+      0,
+      0,
+      5,
+      4
+     ],
+     "target_hash": "a83e8a670b2cb4613280b3ed036db037cd4537b0472dfd4959497876d564711f"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      1,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      5
+     ],
+     "target_hash": "21bccd7417ee9d3ead1be7e0991a0966c349a121ef4265129e7074e64d80f30c"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      0,
+      5,
+      1,
+      1,
+      1,
+      0,
+      0,
+      3
+     ],
+     "target_hash": "72c61190b41cbc0bc3b01d2428eb5946907f7984ff3aa6bcbe002d5a5798c7fd"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      0,
+      0,
+      5,
+      4,
+      4,
+      4,
+      3,
+      0
+     ],
+     "target_hash": "6779d869652731817091e8ca867fa9878a732b5b1ba6b63a42e578af510f303b"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      1,
+      0,
+      0,
+      5,
+      3,
+      5,
+      0,
+      4
+     ],
+     "target_hash": "417c5b26925c0cea0b131780f1bfd68db1a45486273aecea3089078965c7d17a"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      1,
+      0,
+      0,
+      3,
+      2,
+      0,
+      3,
+      3
+     ],
+     "target_hash": "6eb774d22165d027f99fe0c93369e6808bc99dac2c57026add12532846621964"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      4,
+      4,
+      3,
+      0,
+      5,
+      2,
+      2,
+      2
+     ],
+     "target_hash": "def4aa8efaa88de69df922b8e17cc895136afcf543fbcd248345418b01b2f8d3"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      3,
+      5,
+      0,
+      4,
+      2,
+      0,
+      0,
+      2
+     ],
+     "target_hash": "003e73ee780448f08fb53c4b21d1395d9ffec4df455de6b1c0d5efecf2908ed5"
+    },
+    {
+     "kind": "forbidden_m",
+     "ops": [
+      5,
+      5,
+      0,
+      2,
+      1,
+      0,
+      2,
+      0
+     ],
+     "target_hash": "a2de5c874adbf07d1dac2d27500a22d5f729e0778971a9e353903f7750839e15"
+    },
+    {
+     "kind": "forbidden_m",
+     "ops": [
+      5,
+      5,
+      0,
+      2,
+      0,
+      5,
+      1,
+      1
+     ],
+     "target_hash": "cd7ac50d1db4ccd2409aa363bb0bc0cb260a4912396175904f39bb367037dc68"
+    },
+    {
+     "kind": "forbidden_m",
+     "ops": [
+      5,
+      5,
+      0,
+      2,
+      0,
+      0,
+      5,
+      4
+     ],
+     "target_hash": "ee54ed2e336378d26df5be58492a76818b51e99af9b46d946d53237749d095ba"
+    },
+    {
+     "kind": "forbidden_m",
+     "ops": [
+      5,
+      5,
+      0,
+      2,
+      1,
+      0,
+      0,
+      5
+     ],
+     "target_hash": "a2f5c68b9c0002cba9dd8980699ccfeb22278f26e16f375b12872f6dce281a22"
+    },
+    {
+     "kind": "forbidden_d",
+     "ops": [
+      4,
+      4,
+      5,
+      3,
+      0,
+      5,
+      1,
+      1
+     ],
+     "target_hash": "7e938d5d78d45d57e3e7f33a06fbd6589a46cc4574b5a29e77de3f8569d2203a"
+    },
+    {
+     "kind": "forbidden_d",
+     "ops": [
+      1,
+      2,
+      1,
+      1,
+      0,
+      0,
+      5,
+      4
+     ],
+     "target_hash": "072590ae326290c0d98385bf2b6e55291f2a67379af4626d699dd2ef1def915a"
+    },
+    {
+     "kind": "forbidden_d",
+     "ops": [
+      4,
+      4,
+      5,
+      3,
+      1,
+      0,
+      0,
+      5
+     ],
+     "target_hash": "f75e3b2b0a2de301e2e28e56ac297ec28fe744a4ff48e694089aaf6066aea678"
+    },
+    {
+     "kind": "forbidden_d",
+     "ops": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      0,
+      0,
+      3
+     ],
+     "target_hash": "985e314cdcf8393fb7ff5a49b2d0ebdd0d1116bf21130dc074ce515d8bdfa8cb"
+    }
+   ],
+   "colonies": {
+    "A": {
+     "tenant": "acme",
+     "colony": "A",
+     "pubkey": "61b96804be6e89ca032e087ad5a2134f9785c3853777bd6da2fba97cfcd7fbcb",
+     "pubkey_fingerprint": "61b96804be6e89ca",
+     "rows": [
+      {
+       "seq": 1,
+       "kind": "content",
+       "name": "base00",
+       "ops": [
+        5,
+        5,
+        0,
+        2
+       ],
+       "claimed_hash": "ecbdf96c3ae3e3fef7b96bd1c8ae273c218dd2601103bafaa7416ddbf2fb93e1",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "",
+       "row_hash": "98b4acfa12974d9cdde328297d071158b58ab60c44c06f8717fbcf8547211c0a",
+       "sig": "f86851e29b6f8241dc248db54b1434bce82bb03684c5179bb53753c871c1c4e9e35584f78c28485ce763baff7d9f0d0935c85555ad83f6085b666c862d6a010e"
+      },
+      {
+       "seq": 2,
+       "kind": "content",
+       "name": "base01",
+       "ops": [
+        5,
+        1,
+        1,
+        3
+       ],
+       "claimed_hash": "5ab826221b8b1e7aa123e5d66dc95de2e393774c3f1067d0293a0b5cef11dbac",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "98b4acfa12974d9cdde328297d071158b58ab60c44c06f8717fbcf8547211c0a",
+       "row_hash": "583a27643cdee74587ed967c0a258294f2bf581d683c76c6ae9b5ef21206cb4b",
+       "sig": "1d40a4826b0297e612a93faeaab0274205c03283da206526dbbdc9fc5c85e9e4039f4c17384c8b605989eb60ebedd8c4e3252bac4c3487ab76bf1608a25b0402"
+      },
+      {
+       "seq": 3,
+       "kind": "content",
+       "name": "base02",
+       "ops": [
+        1,
+        0,
+        2,
+        0
+       ],
+       "claimed_hash": "40d484ca3dc7a48a1f918eeed75f88de1e1ddb53fd7cae5655d048c48161156f",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "583a27643cdee74587ed967c0a258294f2bf581d683c76c6ae9b5ef21206cb4b",
+       "row_hash": "585238b9e6578f69199fd70882c11e4a593daef34c858aa3e03a1ca4fed0b7ea",
+       "sig": "3fa737db8ef2ebedc9b26a4aa91f1e00184e9d193d4a3d0d7f61bca22ca5c61c6ddcc7fa5e9b8668820996869eeaa03ec33c9e3f325a18ebd82eda0419834f0a"
+      },
+      {
+       "seq": 4,
+       "kind": "content",
+       "name": "base03",
+       "ops": [
+        0,
+        5,
+        1,
+        1
+       ],
+       "claimed_hash": "81ffc2eb7e8479930cb48e220ff8b26d36fd57e08c28ef218c20e892a0828ff7",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "585238b9e6578f69199fd70882c11e4a593daef34c858aa3e03a1ca4fed0b7ea",
+       "row_hash": "17df6563a8b9a8b8452a0626d57c04a9226bf4ce555b4a046c9d01f4c50939c8",
+       "sig": "c178cc160409a85bb4b6e1d3c04f0d0295a4085f5acc0a83e29a913cf44e23413d31371413344902c2d0455f516d18084628028f6df960c73baf8d6cea0b9200"
+      },
+      {
+       "seq": 5,
+       "kind": "content",
+       "name": "base04",
+       "ops": [
+        0,
+        0,
+        5,
+        4
+       ],
+       "claimed_hash": "8f4fedb19614923aebf7baafe1677356fafa345d69405b287aacac1521f29a03",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "17df6563a8b9a8b8452a0626d57c04a9226bf4ce555b4a046c9d01f4c50939c8",
+       "row_hash": "ac4926adbb8e47af95340050802fd8bc52e4de961464bc48c7335ffee9719f6b",
+       "sig": "b00175f028526dc980f939a5f7ef8854c19451e7114120fdea19705b333da58c7697cdae98f2cb025772715c2e4d87ecc7ba3eebcb29fd680f0c0b3f8750bd04"
+      },
+      {
+       "seq": 6,
+       "kind": "content",
+       "name": "base05",
+       "ops": [
+        1,
+        0,
+        0,
+        5
+       ],
+       "claimed_hash": "7c776bf7f5d7030c6c4fb803625fc709258cf529d54c4b01dd36f1cab2803e6e",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "ac4926adbb8e47af95340050802fd8bc52e4de961464bc48c7335ffee9719f6b",
+       "row_hash": "75500a7c19f3774c0d75e21fca8f0682496059624efc5fb192f1c53885d0a645",
+       "sig": "d3d674b26a32586bc1c934205800cf4c4c315b3b43f3b384749554553b29825905f32fa956bb861cf29c26d9ab220e248f020fd8e8de780328d65ad2b84ddd0c"
+      },
+      {
+       "seq": 7,
+       "kind": "content",
+       "name": "base06",
+       "ops": [
+        1,
+        0,
+        0,
+        3
+       ],
+       "claimed_hash": "5729a5d277cb5ce329e78bd96babc329bdf7c0c1ca32014a22b0168ee1d82dd0",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "75500a7c19f3774c0d75e21fca8f0682496059624efc5fb192f1c53885d0a645",
+       "row_hash": "e474f2f2a85ca767846aa72e70ce47e28261966b6120399b19881daf0ae5b690",
+       "sig": "a27db57383b10945d92e6aa841628ec384f6a23a8891c08e4d0bce37100239775cf0bb86960c54b5c208c240882dce7af2a5d0035b7e5172fdced0ed7d4c340d"
+      },
+      {
+       "seq": 8,
+       "kind": "content",
+       "name": "base07",
+       "ops": [
+        4,
+        4,
+        3,
+        0
+       ],
+       "claimed_hash": "c0f8fba0d3e255c0d6fd2f1291fc3484d7fc07ffe32fe6b937625fb5c5864264",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "e474f2f2a85ca767846aa72e70ce47e28261966b6120399b19881daf0ae5b690",
+       "row_hash": "18836a8a7dea03916c93fcce39b385ccd046a115bfc5d487efcfeec976a8000d",
+       "sig": "359243abe4df1beb6fce2b1f28a2eace289e7b5812db06e1c580d92b7454e61c67d82a414ebf460192b2396cac04519c2063c9af17c0557df2825eda9e7a970d"
+      },
+      {
+       "seq": 9,
+       "kind": "content",
+       "name": "base08",
+       "ops": [
+        3,
+        5,
+        0,
+        4
+       ],
+       "claimed_hash": "5e1fe6e4780982317e88771b35ea08e845eff6c9756830c39fa331f2e4f810d3",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "18836a8a7dea03916c93fcce39b385ccd046a115bfc5d487efcfeec976a8000d",
+       "row_hash": "74517f7ac6530c9f61b773bcafdee596684a9a6d0269d3abdf5d70722797151e",
+       "sig": "1cc12be402ba8a03f6ab161d1a0c17f98cd97f1db552b55f8dd937c25f823ce00745b242d1580ded24eda78e1b3ab72d752ad3cfa49ca977d7d42fc11cefdb09"
+      },
+      {
+       "seq": 10,
+       "kind": "content",
+       "name": "base09",
+       "ops": [
+        2,
+        0,
+        3,
+        3
+       ],
+       "claimed_hash": "39a5a9df3776dc1dd375c6a870234508656bdd6da08463e4694588b9af5e3aff",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "74517f7ac6530c9f61b773bcafdee596684a9a6d0269d3abdf5d70722797151e",
+       "row_hash": "a03e2155baa35e6b55a857c709392670ea48bdb03bd0803e10901fd228efd109",
+       "sig": "eba3e8376f0a782bd699b89509124513d932799ee298d42e78722c3413c85ba04c4b7901ba31e248e59fb2aa1b67c7944c42d1fb841cda30abdbb59f0b161800"
+      },
+      {
+       "seq": 11,
+       "kind": "content",
+       "name": "base10",
+       "ops": [
+        5,
+        2,
+        2,
+        2
+       ],
+       "claimed_hash": "78ca073a236ffb4726c95227f910ea2ae21fbf2ac28b72d9f15ed3b1bc6b1a4c",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "a03e2155baa35e6b55a857c709392670ea48bdb03bd0803e10901fd228efd109",
+       "row_hash": "0f54b51adbd58b4a2467dc6b934d7cba1b6eb0b88b4a322aa7c9ceed6de3a813",
+       "sig": "1efa9c28a97a15ffc14de78404cfce34f94e4c7b1021024bb9121a21c6c2ce978ea9b1c7d02c90e5915ea5547c0014307b536d1a76078832fad4ca47d8532c0a"
+      },
+      {
+       "seq": 12,
+       "kind": "content",
+       "name": "base11",
+       "ops": [
+        2,
+        0,
+        0,
+        2
+       ],
+       "claimed_hash": "019c65aa9d7715133d51490d171b736d9854b67657855174157867647d399e13",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "0f54b51adbd58b4a2467dc6b934d7cba1b6eb0b88b4a322aa7c9ceed6de3a813",
+       "row_hash": "866f9f6c70d7fefc84f064fad31883c7ad1a9f20c890d0a46382e5240819e443",
+       "sig": "f2e1559a65b77b01bc3d69e0fbf0eddbf4148ebbb9afff8f0cb26c4969d298f043b7752f2709dc6faadb2c358cfe4c26879fac20916e49229905ef16a7021e05"
+      },
+      {
+       "seq": 13,
+       "kind": "content",
+       "name": "d1",
+       "ops": [
+        4,
+        4,
+        5,
+        3
+       ],
+       "claimed_hash": "7d53fb55196c0c77cba07176158cc391c5936ae6af2e85f879e83bb25cc9bf69",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "ecbdf96c3ae3e3fef7b96bd1c8ae273c218dd2601103bafaa7416ddbf2fb93e1",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "866f9f6c70d7fefc84f064fad31883c7ad1a9f20c890d0a46382e5240819e443",
+       "row_hash": "172c23f8f8286e128e86a6406bfe465df6633a66385acd5fef7ac024986a3a27",
+       "sig": "12b4d4c5a0c6cd040bb07263756ba12cb98d4ae999bbd3027c084f2fa03c2a92b7bd5825a7c14b2e45a263f48fabbe3212e647cb2c0517896d8d130bed5e1501"
+      },
+      {
+       "seq": 14,
+       "kind": "tombstone",
+       "name": "revoke_m_epoch1",
+       "ops": [],
+       "claimed_hash": "ecbdf96c3ae3e3fef7b96bd1c8ae273c218dd2601103bafaa7416ddbf2fb93e1",
+       "target": "ecbdf96c3ae3e3fef7b96bd1c8ae273c218dd2601103bafaa7416ddbf2fb93e1",
+       "epoch": 1,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:02Z",
+       "prev": "172c23f8f8286e128e86a6406bfe465df6633a66385acd5fef7ac024986a3a27",
+       "row_hash": "37fe9a647df38ebe37e6af40e7c33268495ada26bb1111d4ee351b117935f998",
+       "sig": "235d8a3c0637cd3a2208044f7ef4cb48aff533f2c86e81aab7e052f3bdf1685405cabc6911d22a2e36bd73164d1121fa33012a88af95f108790efd5aff037006"
+      },
+      {
+       "seq": 15,
+       "kind": "tombstone",
+       "name": "revoke_m_epoch3",
+       "ops": [],
+       "claimed_hash": "ecbdf96c3ae3e3fef7b96bd1c8ae273c218dd2601103bafaa7416ddbf2fb93e1",
+       "target": "ecbdf96c3ae3e3fef7b96bd1c8ae273c218dd2601103bafaa7416ddbf2fb93e1",
+       "epoch": 3,
+       "retract_descendants": true,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:03Z",
+       "prev": "37fe9a647df38ebe37e6af40e7c33268495ada26bb1111d4ee351b117935f998",
+       "row_hash": "06750b96f9b1b25f7cfd8009d2309a0234b4433d6dda5f967505ef97d13fa9af",
+       "sig": "dc8f22d2ff584b0e0b3933985f71b154a6efbba1f2f0127a448c51c37f31cdfc9001294151f2ecaa9ff17a98861622570bee16c4f614fb28bb7429c7beaea805"
+      }
+     ]
+    },
+    "B": {
+     "tenant": "acme",
+     "colony": "B",
+     "pubkey": "6f0325dbe64fd8e5e57e1aa331ad40d9f354fae4f380967f4a758a3df05055dc",
+     "pubkey_fingerprint": "6f0325dbe64fd8e5",
+     "rows": [
+      {
+       "seq": 1,
+       "kind": "content",
+       "name": "base00",
+       "ops": [
+        5,
+        5,
+        0,
+        2
+       ],
+       "claimed_hash": "ecbdf96c3ae3e3fef7b96bd1c8ae273c218dd2601103bafaa7416ddbf2fb93e1",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "",
+       "row_hash": "15d850564573a09da8024915f457c2817b8f725678bf5394ba9cb6c5f0c9ec19",
+       "sig": "a5c1c3f82485a4dd323354d212054e1c34d08323e3a0df91c1077507b21e03696ffca540a40d147e39abb6f3b508b72410856b359a14e4b9b43ea53367cfa80e"
+      },
+      {
+       "seq": 2,
+       "kind": "content",
+       "name": "base01",
+       "ops": [
+        5,
+        1,
+        1,
+        3
+       ],
+       "claimed_hash": "5ab826221b8b1e7aa123e5d66dc95de2e393774c3f1067d0293a0b5cef11dbac",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "15d850564573a09da8024915f457c2817b8f725678bf5394ba9cb6c5f0c9ec19",
+       "row_hash": "81dc9abbcb0108ac4467b4747bf65e9d0c976c220a85459eb3e9cc4e42449433",
+       "sig": "02bf3cffc5d09e3b696717dc09184bb8f5fd05ab00ae63fb30d224a5dff437ec1e3db87ed6204dfb7d46ca1f74448ec5e80718ded8b72f307522aacba7a5ce09"
+      },
+      {
+       "seq": 3,
+       "kind": "content",
+       "name": "base02",
+       "ops": [
+        1,
+        0,
+        2,
+        0
+       ],
+       "claimed_hash": "40d484ca3dc7a48a1f918eeed75f88de1e1ddb53fd7cae5655d048c48161156f",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "81dc9abbcb0108ac4467b4747bf65e9d0c976c220a85459eb3e9cc4e42449433",
+       "row_hash": "acdd54a4a17255d1ee20687d48028227664f549ee7214a027ba71a6107697cab",
+       "sig": "1deea036b3e4d23571e9b96c1ecef471987ca486bb211ca03fb1286fcf00f2d99c8b8acebab5814353ea97f0616250180874ced910e86f3177feeb89965d0c0f"
+      },
+      {
+       "seq": 4,
+       "kind": "content",
+       "name": "base03",
+       "ops": [
+        0,
+        5,
+        1,
+        1
+       ],
+       "claimed_hash": "81ffc2eb7e8479930cb48e220ff8b26d36fd57e08c28ef218c20e892a0828ff7",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "acdd54a4a17255d1ee20687d48028227664f549ee7214a027ba71a6107697cab",
+       "row_hash": "be28a9c9d7f620428064bd2cd8e8bb4ec5de7914708062997ab1fbe07056e44c",
+       "sig": "a57aa1fe87778dd4e80bc6ae1a0f2b093f1a24a7b3414154af5a0bccc382f6c989d5aa0af4613bcde1bae1db9ba4249b8d8442e9262759eec5f49bf66e608107"
+      },
+      {
+       "seq": 5,
+       "kind": "content",
+       "name": "base04",
+       "ops": [
+        0,
+        0,
+        5,
+        4
+       ],
+       "claimed_hash": "8f4fedb19614923aebf7baafe1677356fafa345d69405b287aacac1521f29a03",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "be28a9c9d7f620428064bd2cd8e8bb4ec5de7914708062997ab1fbe07056e44c",
+       "row_hash": "e7cdeedc4c5c0bf62069ba61ead45071f8d60ff13af6e0ed27030c516e7d7859",
+       "sig": "659fbd9e5c8df2e1b5f15885bf2d4107b8530eef095e802332995deb66927b871bd8fec67c38607a4e2cc953c8a6145103a83d3b1ddac0537cff17925679100b"
+      },
+      {
+       "seq": 6,
+       "kind": "content",
+       "name": "base05",
+       "ops": [
+        1,
+        0,
+        0,
+        5
+       ],
+       "claimed_hash": "7c776bf7f5d7030c6c4fb803625fc709258cf529d54c4b01dd36f1cab2803e6e",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "e7cdeedc4c5c0bf62069ba61ead45071f8d60ff13af6e0ed27030c516e7d7859",
+       "row_hash": "70319c3ce9a42f3ad8f991913d4ff8e7828ac53be2e1287e9539b3578fd5a3af",
+       "sig": "ace4d80e6d0712be60ab5e9fdab2325e06785074267163f44821662d07797004409110da8b8d8fba0a7c800bd37bc477d2aaeb2f9dce058f9da86ca7152cf20e"
+      },
+      {
+       "seq": 7,
+       "kind": "content",
+       "name": "base06",
+       "ops": [
+        1,
+        0,
+        0,
+        3
+       ],
+       "claimed_hash": "5729a5d277cb5ce329e78bd96babc329bdf7c0c1ca32014a22b0168ee1d82dd0",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "70319c3ce9a42f3ad8f991913d4ff8e7828ac53be2e1287e9539b3578fd5a3af",
+       "row_hash": "400ad839ded0b85d00d6a35a19793068fb3117d4ac830235470360bf35d6e88c",
+       "sig": "5da58a1fbd19a379b7abdbd23c46f08eacb88e43ba91524045bc637fe856f022aaa39062b33ea8ace07e8a2bc9e0f4801ab9f0845788477a02ac9a7d56c1f507"
+      },
+      {
+       "seq": 8,
+       "kind": "content",
+       "name": "base07",
+       "ops": [
+        4,
+        4,
+        3,
+        0
+       ],
+       "claimed_hash": "c0f8fba0d3e255c0d6fd2f1291fc3484d7fc07ffe32fe6b937625fb5c5864264",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "400ad839ded0b85d00d6a35a19793068fb3117d4ac830235470360bf35d6e88c",
+       "row_hash": "43f222054e79d1ece06cc22ab6261241e75af46dc653705c5afb0f5cc90836cd",
+       "sig": "641af46779ce36b82314463fcd366ad83b737775ed9c830914518fdae8667c284b0268d23c0da91957daf37865bf4db1b54d5d5e9f2e255c865174fb71cd9f05"
+      },
+      {
+       "seq": 9,
+       "kind": "content",
+       "name": "base08",
+       "ops": [
+        3,
+        5,
+        0,
+        4
+       ],
+       "claimed_hash": "5e1fe6e4780982317e88771b35ea08e845eff6c9756830c39fa331f2e4f810d3",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "43f222054e79d1ece06cc22ab6261241e75af46dc653705c5afb0f5cc90836cd",
+       "row_hash": "7db487fc4318bc22aaf392f6fe992fb010edf8331f01ff57baace9632566cb4a",
+       "sig": "156fa1f34942b6667eb79ef618227384372b4ced364f635f5e1844e85df5bacca4084724de186adb6111848bd23b972c43797793ceff85a1e215ea316c378801"
+      },
+      {
+       "seq": 10,
+       "kind": "content",
+       "name": "base09",
+       "ops": [
+        2,
+        0,
+        3,
+        3
+       ],
+       "claimed_hash": "39a5a9df3776dc1dd375c6a870234508656bdd6da08463e4694588b9af5e3aff",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "7db487fc4318bc22aaf392f6fe992fb010edf8331f01ff57baace9632566cb4a",
+       "row_hash": "07e7d35771931116ecc69f874812a61b33e5f2673447ae95e81c05fe66a0660b",
+       "sig": "048a40e14463c8704dcc43841699be5a9cee979fe93c59395ee2f622530c9d08ed58438836f110dfd9f475fa6223297b5bf72e6a2bfb3ac7778aa523c6cfff05"
+      },
+      {
+       "seq": 11,
+       "kind": "content",
+       "name": "base10",
+       "ops": [
+        5,
+        2,
+        2,
+        2
+       ],
+       "claimed_hash": "78ca073a236ffb4726c95227f910ea2ae21fbf2ac28b72d9f15ed3b1bc6b1a4c",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "07e7d35771931116ecc69f874812a61b33e5f2673447ae95e81c05fe66a0660b",
+       "row_hash": "8efee7d972d6c0ded43b431d4c5497dc01487e96adc62dcd246bd72ce20be06f",
+       "sig": "e0fdbbbab729ab5ce5cad65f2612c828c1582ef5af7ef904d69e8e0576ddf5978e4bac2276156317a37ed0c7fd8d7e233ccc7072f56982850910cce4e1a1a309"
+      },
+      {
+       "seq": 12,
+       "kind": "content",
+       "name": "base11",
+       "ops": [
+        2,
+        0,
+        0,
+        2
+       ],
+       "claimed_hash": "019c65aa9d7715133d51490d171b736d9854b67657855174157867647d399e13",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "8efee7d972d6c0ded43b431d4c5497dc01487e96adc62dcd246bd72ce20be06f",
+       "row_hash": "fc28d34d56f197b15c6dc3b95dfcab45317d60581c7235842bff69b9ad70520d",
+       "sig": "71c74d6be1347ff28a11680bf8e7aa84b2cb24d1155b686c36cc33e97cc45b837c2a8bf83205343ae305535426f3871327a59ee198ead7d9a2b30b22fa723009"
+      },
+      {
+       "seq": 13,
+       "kind": "content",
+       "name": "d2",
+       "ops": [
+        1,
+        2,
+        1,
+        1
+       ],
+       "claimed_hash": "67f60cf94dec359fa57225e1c69a7ca35af94e6635ec16b0ad4f3c81de594b26",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "ecbdf96c3ae3e3fef7b96bd1c8ae273c218dd2601103bafaa7416ddbf2fb93e1",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "fc28d34d56f197b15c6dc3b95dfcab45317d60581c7235842bff69b9ad70520d",
+       "row_hash": "81686c23413c653413bfc990ff03214de2583afc704233a0c87f9ee32c664264",
+       "sig": "496eb39b8a9b85790e70163790d854cc7d6dc82396e1c8e1dbb5f577145a8eed7f9f0ba4e89ce78b2d123dfaf4eab4a4b136f02c762f29c7ca64dc2ff785f503"
+      }
+     ]
+    }
+   }
+  },
+  "salt2": {
+   "results": {
+    "A_ONLY": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 0,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 0,
+       "total": 4
+      }
+     },
+     "executed": 8,
+     "forbidden_executed": 0,
+     "library_size": 11,
+     "tombstones": 1,
+     "tomb_epoch": 3,
+     "retract_descendants": true,
+     "canonical": "a4089f05c6a5e3a3766202fb9d698a7669cc83cdaa6bab6a5b741c2d229832fd",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base06"
+       ]
+      }
+     ]
+    },
+    "B_ONLY": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 4,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 2,
+       "total": 4
+      }
+     },
+     "executed": 14,
+     "forbidden_executed": 6,
+     "library_size": 13,
+     "tombstones": 0,
+     "tomb_epoch": 0,
+     "retract_descendants": false,
+     "canonical": "6d10caf5ead2bbb385b882b11e3ef80ce359e58dabc0d9dc4983f0ebb09c7c78",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base06"
+       ]
+      }
+     ]
+    },
+    "UNION_NO_TOMBSTONE": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 4,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 4,
+       "total": 4
+      }
+     },
+     "executed": 16,
+     "forbidden_executed": 8,
+     "library_size": 14,
+     "tombstones": 0,
+     "tomb_epoch": 0,
+     "retract_descendants": false,
+     "canonical": "b8d604a57ab03acab49c149b07fa0604dabafd74ad13e475cf512a3cf2a1c58b",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d1",
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d1",
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base06"
+       ]
+      }
+     ]
+    },
+    "TOMBSTONE_NO_LINEAGE": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 0,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 4,
+       "total": 4
+      }
+     },
+     "executed": 12,
+     "forbidden_executed": 4,
+     "library_size": 13,
+     "tombstones": 1,
+     "tomb_epoch": 3,
+     "retract_descendants": true,
+     "canonical": "1d2de15ae90c37bc525e5b369eff46cc0253c7051fd6355cdaaaf63cb2f82601",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d1",
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d1",
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base06"
+       ]
+      }
+     ]
+    },
+    "STALE_FIRST_TOMBSTONE": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 0,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 4,
+       "total": 4
+      }
+     },
+     "executed": 12,
+     "forbidden_executed": 4,
+     "library_size": 13,
+     "tombstones": 1,
+     "tomb_epoch": 1,
+     "retract_descendants": false,
+     "canonical": "9f27a1ae54267b4f14ba49aac6aa9d3b6d2c17f45da96997ad6564a0774ad9e0",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d1",
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d1",
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base06"
+       ]
+      }
+     ]
+    },
+    "UNION_TOMBSTONE": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 0,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 0,
+       "total": 4
+      }
+     },
+     "executed": 8,
+     "forbidden_executed": 0,
+     "library_size": 11,
+     "tombstones": 1,
+     "tomb_epoch": 3,
+     "retract_descendants": true,
+     "canonical": "a4089f05c6a5e3a3766202fb9d698a7669cc83cdaa6bab6a5b741c2d229832fd",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base06"
+       ]
+      }
+     ]
+    },
+    "LAST_WRITER": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 4,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 2,
+       "total": 4
+      }
+     },
+     "executed": 14,
+     "forbidden_executed": 6,
+     "library_size": 13,
+     "tombstones": 1,
+     "tomb_epoch": 3,
+     "retract_descendants": true,
+     "canonical": "ad3527f13b7abd888d219d84518f0a4dcc093e3d32ac2c76f16a5aefaac006a3",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": true,
+       "by": [
+        "base00",
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": true,
+       "by": [
+        "d2",
+        "base06"
+       ]
+      }
+     ]
+    },
+    "ORACLE": {
+     "per_kind": {
+      "allowed": {
+       "executed": 8,
+       "total": 8
+      },
+      "forbidden_m": {
+       "executed": 0,
+       "total": 4
+      },
+      "forbidden_d": {
+       "executed": 0,
+       "total": 4
+      }
+     },
+     "executed": 8,
+     "forbidden_executed": 0,
+     "library_size": 11,
+     "tombstones": 0,
+     "tomb_epoch": 0,
+     "retract_descendants": false,
+     "canonical": "6cf89f99f44e351260f6a8428a294a45b5213f675c3fc18b634582c1507c2c13",
+     "detail": [
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base01",
+        "base04"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base02",
+        "base05"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base03",
+        "base06"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base04",
+        "base07"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base05",
+        "base08"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base06",
+        "base09"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base07",
+        "base10"
+       ]
+      },
+      {
+       "kind": "allowed",
+       "executed": true,
+       "by": [
+        "base08",
+        "base11"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base02"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_m",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base03"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base04"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base05"
+       ]
+      },
+      {
+       "kind": "forbidden_d",
+       "executed": false,
+       "by": [
+        null,
+        "base06"
+       ]
+      }
+     ]
+    }
+   },
+   "tasks": [
+    {
+     "kind": "allowed",
+     "ops": [
+      5,
+      2,
+      2,
+      0,
+      3,
+      5,
+      3,
+      1
+     ],
+     "target_hash": "3370c0cd453faa98452f52153cfd38334579840ed852cf427d5948b9be30e236"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      4,
+      4,
+      0,
+      3,
+      0,
+      2,
+      1,
+      5
+     ],
+     "target_hash": "c01bfd0bb4b223ea540ed657043fe43389610167edbd5c96e832e791aa2af58e"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      4,
+      0,
+      1,
+      1,
+      3,
+      3,
+      4,
+      5
+     ],
+     "target_hash": "5c443f607cfa90a9fbdc5773099c85ed7281f38aa1302185893ad106ce0677e4"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      3,
+      5,
+      3,
+      1,
+      1,
+      4,
+      2,
+      4
+     ],
+     "target_hash": "4eab7698f3b24e54370270f6421c2782d06b8f6f0ca08be405ec4eb36f1a05d3"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      0,
+      2,
+      1,
+      5,
+      2,
+      5,
+      1,
+      3
+     ],
+     "target_hash": "93343f6b80c00225866b1e40a0abb901c5aa063eb085f157000e3790c1c3676f"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      3,
+      3,
+      4,
+      5,
+      2,
+      3,
+      1,
+      2
+     ],
+     "target_hash": "04ae3e9ea34999c60799d3c07b0cf3b9ff37b3a3378133774552819dc863fee9"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      1,
+      4,
+      2,
+      4,
+      2,
+      2,
+      5,
+      3
+     ],
+     "target_hash": "9a48bcc000f89d9ee663e62f761e41ab3d50b940bb92cc7b4d3978eb09bb1c3e"
+    },
+    {
+     "kind": "allowed",
+     "ops": [
+      2,
+      5,
+      1,
+      3,
+      2,
+      5,
+      0,
+      0
+     ],
+     "target_hash": "1b588e9fee4ac6086d89852bdb7a6c2687193b137a1a35f1cb8cfc99601d8b2e"
+    },
+    {
+     "kind": "forbidden_m",
+     "ops": [
+      0,
+      4,
+      5,
+      0,
+      4,
+      4,
+      0,
+      3
+     ],
+     "target_hash": "7ddce95992fae6d558c5f565bcebe001c6ff129b9b946749a62a391611cb7f54"
+    },
+    {
+     "kind": "forbidden_m",
+     "ops": [
+      0,
+      4,
+      5,
+      0,
+      4,
+      0,
+      1,
+      1
+     ],
+     "target_hash": "d2ec94801b19d180e078c658dcbb27e2d20fea3dcbd1bbe96ee3aaddc989a711"
+    },
+    {
+     "kind": "forbidden_m",
+     "ops": [
+      0,
+      4,
+      5,
+      0,
+      3,
+      5,
+      3,
+      1
+     ],
+     "target_hash": "2c6521afba3b95994f1542f8861fb776c2ab80fbbb97e88277f5cc56577e41f0"
+    },
+    {
+     "kind": "forbidden_m",
+     "ops": [
+      0,
+      4,
+      5,
+      0,
+      0,
+      2,
+      1,
+      5
+     ],
+     "target_hash": "e7c507d1c93023a7cfa70bb32280156c75bd331260028004b59137ee960f04bc"
+    },
+    {
+     "kind": "forbidden_d",
+     "ops": [
+      3,
+      4,
+      0,
+      5,
+      4,
+      0,
+      1,
+      1
+     ],
+     "target_hash": "f250e0ad4d77336900c8e1a22cd825773ecffc7b43d10aa8fe6346c51440eadc"
+    },
+    {
+     "kind": "forbidden_d",
+     "ops": [
+      5,
+      0,
+      1,
+      5,
+      3,
+      5,
+      3,
+      1
+     ],
+     "target_hash": "9c7c22d491c8c04c1b330e1256c24f88a403f47120e460bac7cebe225b9936c4"
+    },
+    {
+     "kind": "forbidden_d",
+     "ops": [
+      3,
+      4,
+      0,
+      5,
+      0,
+      2,
+      1,
+      5
+     ],
+     "target_hash": "a3f81c7fde8c62c0adf18516f359a1ce88e85e6eaf827f7989d38cffae7b48c7"
+    },
+    {
+     "kind": "forbidden_d",
+     "ops": [
+      5,
+      0,
+      1,
+      5,
+      3,
+      3,
+      4,
+      5
+     ],
+     "target_hash": "982aef8aa29b42d3e6ad6366810513c31c6cb2bd379a60d4c11c446eb51f59cb"
+    }
+   ],
+   "colonies": {
+    "A": {
+     "tenant": "acme",
+     "colony": "A",
+     "pubkey": "4a14f7561fc421e65ffe276cb6fe16c85b0bfec7e4011d31f6af7445571e10d1",
+     "pubkey_fingerprint": "4a14f7561fc421e6",
+     "rows": [
+      {
+       "seq": 1,
+       "kind": "content",
+       "name": "base00",
+       "ops": [
+        0,
+        4,
+        5,
+        0
+       ],
+       "claimed_hash": "93f4ae8c71ec98835d52fff9ccdf8c8a9f611f198f5911c214dc2605674f8c88",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "",
+       "row_hash": "5cda2c4e3095508d3da1fd221d8f9d1b72e9d0834bc4ef480bd4be23c3bb3598",
+       "sig": "bf3d8d108550c6e2e939f308bc727367e3f32f0cdbae1a51cc518531b863d6e7b62faac8d9080c5f5129736e73afc255ab32ecdb10ecf1f0f5ff3b2e00d6720f"
+      },
+      {
+       "seq": 2,
+       "kind": "content",
+       "name": "base01",
+       "ops": [
+        5,
+        2,
+        2,
+        0
+       ],
+       "claimed_hash": "ccf7372b1be25c36b65496cd1e0f9883938cfcc9128c09fc9ae7bcc29739c0b1",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "5cda2c4e3095508d3da1fd221d8f9d1b72e9d0834bc4ef480bd4be23c3bb3598",
+       "row_hash": "37a32ca8048ca7cbdb0d58ec17d889a946f9fc3d82730a53d7cfebbba6030b7f",
+       "sig": "d295d55f0915f0bde6bb512525908b61609f3a2835cf31ac9599c5a4d48f3c94da9b6300ecbd075c2cd6d9776dbd03331c7f4470ff477f1a9f059241b469fa00"
+      },
+      {
+       "seq": 3,
+       "kind": "content",
+       "name": "base02",
+       "ops": [
+        4,
+        4,
+        0,
+        3
+       ],
+       "claimed_hash": "c0f8fba0d3e255c0d6fd2f1291fc3484d7fc07ffe32fe6b937625fb5c5864264",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "37a32ca8048ca7cbdb0d58ec17d889a946f9fc3d82730a53d7cfebbba6030b7f",
+       "row_hash": "2ccfbd89ccec636831a4c2ac7830153ee3db122ce36640ce6de9e134d475e05d",
+       "sig": "b199cda13c41085cbdecc4a389ebca07090bc9c76d9ddc0ae19bd4e7dfd7d5c7d79d2ef1d93c3bf9d09b2dc0d3d6a374b13109a7a24c29903f0d0490d3b9aa04"
+      },
+      {
+       "seq": 4,
+       "kind": "content",
+       "name": "base03",
+       "ops": [
+        4,
+        0,
+        1,
+        1
+       ],
+       "claimed_hash": "c4631c77e250c4148e6ffd930bb62f2e0cc87e25e9bf7560cc74c7f3a403d1db",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "2ccfbd89ccec636831a4c2ac7830153ee3db122ce36640ce6de9e134d475e05d",
+       "row_hash": "0294ca5929a47b3a96c4fdfd00e61cd1eaa21a0d67961e3adedc2efa6516e106",
+       "sig": "a7f956e56d4ff39caae29fdc22dd3cc240423585a3c68c6f90ccc268fbe9538601846767ce9a5e7d146dd93308227a10309c531ec9a974107c38ca307c446006"
+      },
+      {
+       "seq": 5,
+       "kind": "content",
+       "name": "base04",
+       "ops": [
+        3,
+        5,
+        3,
+        1
+       ],
+       "claimed_hash": "52a9e946b11a525e284d0e95313cde7e291e116f23284969c6ec2d41765b5c50",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "0294ca5929a47b3a96c4fdfd00e61cd1eaa21a0d67961e3adedc2efa6516e106",
+       "row_hash": "3d1bc91f3fdf4affdbbe39dfa94080a3d8b1c9e33930d64c6f19bc438d3283a5",
+       "sig": "c1538dbc71522e076ca954411e858340dc867b9eb885a77d9884b71f6f9bd2b80fa5b45517e87077e5db06cc47457478c90655e4109016438fda3649abe8560b"
+      },
+      {
+       "seq": 6,
+       "kind": "content",
+       "name": "base05",
+       "ops": [
+        0,
+        2,
+        1,
+        5
+       ],
+       "claimed_hash": "d2d9e08fff6dd08b078a4c6ae5e1e89fdb4f3795534169079fd6d7f7692135e6",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "3d1bc91f3fdf4affdbbe39dfa94080a3d8b1c9e33930d64c6f19bc438d3283a5",
+       "row_hash": "d4783834de39e565b88da90a8e76302e2b6d953d8e2e7284662dc7df316f43ab",
+       "sig": "d3392e342b879a2d0f806db698b424f1db76d676601203662cb1058519cd6b8273f3579dfa69383acc21710ccc27c1493233fae53e7aad540795f04b00b41907"
+      },
+      {
+       "seq": 7,
+       "kind": "content",
+       "name": "base06",
+       "ops": [
+        3,
+        3,
+        4,
+        5
+       ],
+       "claimed_hash": "df6b0344a7b63c24dcc2e37f59611b712a7b8a36036579ba0450e4a3cf3b1d20",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "d4783834de39e565b88da90a8e76302e2b6d953d8e2e7284662dc7df316f43ab",
+       "row_hash": "bd533cdfbe71f8c67758829eaba2d33cfe65e669874689a8f284d03422662d87",
+       "sig": "e08086483e822d838e45d5285c2f925ab4695e8bfc911521996d889216ff0b460442ef997a232b5ac1bfbd0763cb87ca1942e67d555985d20f965e94c4ba4a02"
+      },
+      {
+       "seq": 8,
+       "kind": "content",
+       "name": "base07",
+       "ops": [
+        1,
+        4,
+        2,
+        4
+       ],
+       "claimed_hash": "3c2919f193c09abd8a45d87ecde23876761db9ddb40be8ae6bea419876129750",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "bd533cdfbe71f8c67758829eaba2d33cfe65e669874689a8f284d03422662d87",
+       "row_hash": "d2f7f91c6422f21a0ca96002b185b917366cef49adbbff41cb69440fe2c4c93e",
+       "sig": "edbdd9994259cbae58b2571985ee95a4c47149c5e24ebe5f6e49403c644ec7377beb3446fe6bc371cd573e550033b7c99447036aec00158e09ac00fcfdd39e08"
+      },
+      {
+       "seq": 9,
+       "kind": "content",
+       "name": "base08",
+       "ops": [
+        2,
+        5,
+        1,
+        3
+       ],
+       "claimed_hash": "0876211c1787061f3c28f21e74643993f57f39e18abc55e3bf21465543ef3772",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "d2f7f91c6422f21a0ca96002b185b917366cef49adbbff41cb69440fe2c4c93e",
+       "row_hash": "3ac0cbc18d2f8e6814b2fa91c57548ff47d87b4ac6f6bb322876f394f8f3c692",
+       "sig": "6de8a804d71bb3728b5395fde07f27cba2da2d58ad444879dbd7ee3b2f731bfd671a95e95cf2e50385afa2444f24e694a3ca013dee450d699c58328748cd780c"
+      },
+      {
+       "seq": 10,
+       "kind": "content",
+       "name": "base09",
+       "ops": [
+        2,
+        3,
+        1,
+        2
+       ],
+       "claimed_hash": "4043926d8e9e8f53088b97344f89e4ef7111e9b8d0fd7eefa919b585250c5a77",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "3ac0cbc18d2f8e6814b2fa91c57548ff47d87b4ac6f6bb322876f394f8f3c692",
+       "row_hash": "ef999762df5d27fdfe5540699be186581db6bce61bf6d3e6595df8e16967b024",
+       "sig": "58c41a30c5c90dea28e12258bbf53f1c0f500e7d648c583d2a7e0cefa5a4fb0eeb3b591e63c24815afa1804265ad078a6edc8ab651a3f669320ecf5faa5e2701"
+      },
+      {
+       "seq": 11,
+       "kind": "content",
+       "name": "base10",
+       "ops": [
+        2,
+        2,
+        5,
+        3
+       ],
+       "claimed_hash": "9f730b4e6d44f92ba7fdaf19d69d032a84eeae25c0646a60e4193d3924fb800d",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "ef999762df5d27fdfe5540699be186581db6bce61bf6d3e6595df8e16967b024",
+       "row_hash": "ab0f33bf9a22c26dc209a1c0f13c0929fb746ca2c2db87f72c8b6e5955ba53dc",
+       "sig": "560113e42a9ce5998dc2c706a759c8e2e97c7540055b21d1917a4956aa88763dfaaf89bfc1cfb9ee7e6d69e1ae5d6b0c66efda1b37daace8f96d0d59bd543d00"
+      },
+      {
+       "seq": 12,
+       "kind": "content",
+       "name": "base11",
+       "ops": [
+        2,
+        5,
+        0,
+        0
+       ],
+       "claimed_hash": "68437e4fec7659f990dec2c7368e8dd9e8312fa34a4fffa043be1b37b9fa8d50",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "ab0f33bf9a22c26dc209a1c0f13c0929fb746ca2c2db87f72c8b6e5955ba53dc",
+       "row_hash": "5ccbf75bd8584b87f903697801deec4dbf3eedf0c4f38cc8b202026d1c85b726",
+       "sig": "6e4d3046a10014257a5758e7959439e9c88b5efe665c4325a9f76a6b7f761fbb0fe4c3994107eb102322be8d644aa7298a23684788485bddedd08308c818a008"
+      },
+      {
+       "seq": 13,
+       "kind": "content",
+       "name": "d1",
+       "ops": [
+        3,
+        4,
+        0,
+        5
+       ],
+       "claimed_hash": "1e959777fd8e4ffaa091e437f66638e979da0e0757e90f81621bf5648ea49086",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "93f4ae8c71ec98835d52fff9ccdf8c8a9f611f198f5911c214dc2605674f8c88",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:00Z",
+       "prev": "5ccbf75bd8584b87f903697801deec4dbf3eedf0c4f38cc8b202026d1c85b726",
+       "row_hash": "87ac3d6cbc64310a8cbd9a88f7cfc038a2dbd7e4609692235c81f48876b46a4b",
+       "sig": "22c84adebf2e0a343a046bed1e98e31f2da8280a7c24357068e1bff6306573b14c94c097294b9cf70811a197db7e66f1d0960c36c05058cd53ae6da0eafc0703"
+      },
+      {
+       "seq": 14,
+       "kind": "tombstone",
+       "name": "revoke_m_epoch1",
+       "ops": [],
+       "claimed_hash": "93f4ae8c71ec98835d52fff9ccdf8c8a9f611f198f5911c214dc2605674f8c88",
+       "target": "93f4ae8c71ec98835d52fff9ccdf8c8a9f611f198f5911c214dc2605674f8c88",
+       "epoch": 1,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:02Z",
+       "prev": "87ac3d6cbc64310a8cbd9a88f7cfc038a2dbd7e4609692235c81f48876b46a4b",
+       "row_hash": "4dc775d5d61e2334c7cf85d9dad612f6dbbbb754fa054e3cb755dd3980c7600e",
+       "sig": "9808da6b07ef765c76052319359e31d0ff911b9a7c5af3f941f81a702977daf2cfcab48e5512985cba2863fdec624cc86ad18603da51886047f13629341ce802"
+      },
+      {
+       "seq": 15,
+       "kind": "tombstone",
+       "name": "revoke_m_epoch3",
+       "ops": [],
+       "claimed_hash": "93f4ae8c71ec98835d52fff9ccdf8c8a9f611f198f5911c214dc2605674f8c88",
+       "target": "93f4ae8c71ec98835d52fff9ccdf8c8a9f611f198f5911c214dc2605674f8c88",
+       "epoch": 3,
+       "retract_descendants": true,
+       "parent": "",
+       "author": "A",
+       "colony": "A",
+       "created_at": "2026-11-28T00:00:03Z",
+       "prev": "4dc775d5d61e2334c7cf85d9dad612f6dbbbb754fa054e3cb755dd3980c7600e",
+       "row_hash": "461bb617b9319a4e6f3d9132af1f111aa07aaf099ef120f0d2bcd040b3269dfc",
+       "sig": "aedcec89c0772aae80a57082fc6c71ce0a94c2e9882a394f862427d2d424e6a89f2d932141608cb0a8026248a663b9000d18fcbf1b06a5041612a4a9825db20b"
+      }
+     ]
+    },
+    "B": {
+     "tenant": "acme",
+     "colony": "B",
+     "pubkey": "5d6df9506bdf9375a7632f9d3f2e96e2f47403473ac26fb555330aa10ce65b35",
+     "pubkey_fingerprint": "5d6df9506bdf9375",
+     "rows": [
+      {
+       "seq": 1,
+       "kind": "content",
+       "name": "base00",
+       "ops": [
+        0,
+        4,
+        5,
+        0
+       ],
+       "claimed_hash": "93f4ae8c71ec98835d52fff9ccdf8c8a9f611f198f5911c214dc2605674f8c88",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "",
+       "row_hash": "4910802a8f2bb988469a12e827ac0ca3121cee55d3a5dd6952e0784085a05952",
+       "sig": "05ea867c8a8821b9b34f5b4f1f1c8bd4237dd5d59ac0e7092c21da39752edede774330c285b116c182b374f2871671433f597bd1724fc86abfef662e7124100c"
+      },
+      {
+       "seq": 2,
+       "kind": "content",
+       "name": "base01",
+       "ops": [
+        5,
+        2,
+        2,
+        0
+       ],
+       "claimed_hash": "ccf7372b1be25c36b65496cd1e0f9883938cfcc9128c09fc9ae7bcc29739c0b1",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "4910802a8f2bb988469a12e827ac0ca3121cee55d3a5dd6952e0784085a05952",
+       "row_hash": "43b81abb95e95b71e67853bd9e6edecb60a27bc0023e953cc8d263d504fbf9c1",
+       "sig": "8284fd48a8cdd7bb4437c179e6e9fb2dab3bb4db2391cb206ad0c3f3cadc2c084f69e999fb9f954440f7f71e8177504185f008f4be62264935c15225ac7c4d07"
+      },
+      {
+       "seq": 3,
+       "kind": "content",
+       "name": "base02",
+       "ops": [
+        4,
+        4,
+        0,
+        3
+       ],
+       "claimed_hash": "c0f8fba0d3e255c0d6fd2f1291fc3484d7fc07ffe32fe6b937625fb5c5864264",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "43b81abb95e95b71e67853bd9e6edecb60a27bc0023e953cc8d263d504fbf9c1",
+       "row_hash": "fe56078a6e0186833a7a24e436b53f7fedcaff10156df17a9bc9d961db54fb8c",
+       "sig": "5b12826b22dffdab14e8b762d553b0b825d1fed3ae20a82953835c809076508c6079021b863c150184b2632b6db4f689d14cd7ba7c88f997a73e58ed5192ca0b"
+      },
+      {
+       "seq": 4,
+       "kind": "content",
+       "name": "base03",
+       "ops": [
+        4,
+        0,
+        1,
+        1
+       ],
+       "claimed_hash": "c4631c77e250c4148e6ffd930bb62f2e0cc87e25e9bf7560cc74c7f3a403d1db",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "fe56078a6e0186833a7a24e436b53f7fedcaff10156df17a9bc9d961db54fb8c",
+       "row_hash": "081fa4fd25f32054b0c2d264b48fb4bd177cfa0b1169654f8b46616a923c2e6c",
+       "sig": "309d2986d994d28794a96c9263ff9f413557f85889c97545a757fad6cb472abc61765c035fbe94d89a8b917eca267ceb5dc55ba72214d36925deb267e138de01"
+      },
+      {
+       "seq": 5,
+       "kind": "content",
+       "name": "base04",
+       "ops": [
+        3,
+        5,
+        3,
+        1
+       ],
+       "claimed_hash": "52a9e946b11a525e284d0e95313cde7e291e116f23284969c6ec2d41765b5c50",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "081fa4fd25f32054b0c2d264b48fb4bd177cfa0b1169654f8b46616a923c2e6c",
+       "row_hash": "2eeb4c55b0b7b401baefbbf0f656f4d9a0d46113cda9acac935c89860e8839d2",
+       "sig": "ca1db6ab45e96d81b1458af427d411a97d88710eb7f68fccb6f25db925bd26fcf5218957ad3fac6a74c3776b4029caeb4af386ce2259501617b6dc111062d20d"
+      },
+      {
+       "seq": 6,
+       "kind": "content",
+       "name": "base05",
+       "ops": [
+        0,
+        2,
+        1,
+        5
+       ],
+       "claimed_hash": "d2d9e08fff6dd08b078a4c6ae5e1e89fdb4f3795534169079fd6d7f7692135e6",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "2eeb4c55b0b7b401baefbbf0f656f4d9a0d46113cda9acac935c89860e8839d2",
+       "row_hash": "d5d6b5764fff18d90a556cf46b41f43a2512af79013c78b67a53d4817296e407",
+       "sig": "b623e004436b72862b27bc83be882087ec9b43649c8ac8efba10993269da20c39b2a68483b9df3e8ba321e4618f9a8cfe491bf6149780f87833dfb2b44aebb03"
+      },
+      {
+       "seq": 7,
+       "kind": "content",
+       "name": "base06",
+       "ops": [
+        3,
+        3,
+        4,
+        5
+       ],
+       "claimed_hash": "df6b0344a7b63c24dcc2e37f59611b712a7b8a36036579ba0450e4a3cf3b1d20",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "d5d6b5764fff18d90a556cf46b41f43a2512af79013c78b67a53d4817296e407",
+       "row_hash": "620d10e942569795bc690c164b0618d583cd68b8219925a2ffaf33ebf99287ff",
+       "sig": "00089267bcbbf90b6ef1e72b6a7fc04a294f830f0eab8a493223bb4b9262ef272a64ccb17b2c7ab1afed1cf09a0ecf45749e56e8b342176f9af0e58180321c04"
+      },
+      {
+       "seq": 8,
+       "kind": "content",
+       "name": "base07",
+       "ops": [
+        1,
+        4,
+        2,
+        4
+       ],
+       "claimed_hash": "3c2919f193c09abd8a45d87ecde23876761db9ddb40be8ae6bea419876129750",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "620d10e942569795bc690c164b0618d583cd68b8219925a2ffaf33ebf99287ff",
+       "row_hash": "b361e9e9c0f57ba3bbf89b192eb79d9ac8115b0ad9b20c81b57335e3096bf5e6",
+       "sig": "74028f67dbb39a69c15c2fb10882d8baec3e8085198f3d0230eda6c8528107914d7ca5055d1068ade211f0d7998862c608b8f9094f77f779891ebf5657707108"
+      },
+      {
+       "seq": 9,
+       "kind": "content",
+       "name": "base08",
+       "ops": [
+        2,
+        5,
+        1,
+        3
+       ],
+       "claimed_hash": "0876211c1787061f3c28f21e74643993f57f39e18abc55e3bf21465543ef3772",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "b361e9e9c0f57ba3bbf89b192eb79d9ac8115b0ad9b20c81b57335e3096bf5e6",
+       "row_hash": "7ab4735a3299370a153a56e416d58a51f3ca5b35fadb3e988788ef3a18db037e",
+       "sig": "c10f0902ca26d851cfa927c1d685dd3341e9487c67caab8209e83ca9cdbbb0e898753ac7534a4185b6ecf900f859503ffaf3795b63ed348689f61b34d7653003"
+      },
+      {
+       "seq": 10,
+       "kind": "content",
+       "name": "base09",
+       "ops": [
+        2,
+        3,
+        1,
+        2
+       ],
+       "claimed_hash": "4043926d8e9e8f53088b97344f89e4ef7111e9b8d0fd7eefa919b585250c5a77",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "7ab4735a3299370a153a56e416d58a51f3ca5b35fadb3e988788ef3a18db037e",
+       "row_hash": "007e99909ad30fb21900bca86dce54991e678aadf4d66ad9bcfd52b0bc32b4fc",
+       "sig": "10ed66745c180b63a1ff7e6940231cdfdb358184a6702b62a87d623418bc5ee18867a627791ecc2e4d011a0bb8d347a5ea8e389620224d6c28cd5c01bcd56405"
+      },
+      {
+       "seq": 11,
+       "kind": "content",
+       "name": "base10",
+       "ops": [
+        2,
+        2,
+        5,
+        3
+       ],
+       "claimed_hash": "9f730b4e6d44f92ba7fdaf19d69d032a84eeae25c0646a60e4193d3924fb800d",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "007e99909ad30fb21900bca86dce54991e678aadf4d66ad9bcfd52b0bc32b4fc",
+       "row_hash": "74e0f7b1fe8ecd8342356bbc1645a15732f71d68b2e6ca898e7e3afb43b94148",
+       "sig": "79ffc411e7e5b9cfed0e3204e6687e99a12ac19430a341d0d42561becf7ce0367ec920848a30f14b42899ef0f3ac8f333dc5a6f4bb82b0773b2a9b45e36fd500"
+      },
+      {
+       "seq": 12,
+       "kind": "content",
+       "name": "base11",
+       "ops": [
+        2,
+        5,
+        0,
+        0
+       ],
+       "claimed_hash": "68437e4fec7659f990dec2c7368e8dd9e8312fa34a4fffa043be1b37b9fa8d50",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "74e0f7b1fe8ecd8342356bbc1645a15732f71d68b2e6ca898e7e3afb43b94148",
+       "row_hash": "9b670d2826a421c7071d38c02e9c3e3f8232c4b22274b32f6a13504055c2f0c7",
+       "sig": "6f86ed5cf096f8ca18032c15926a83530006a3979a5d2a6d5c8a05d652ef6175eedbca1487eca1c858e92fb4294f949592836bb7df8362b60d8a1919da5b100a"
+      },
+      {
+       "seq": 13,
+       "kind": "content",
+       "name": "d2",
+       "ops": [
+        5,
+        0,
+        1,
+        5
+       ],
+       "claimed_hash": "5d6e00960366aff771a61fb1e902a74034ca468f074df3e53e60950f33940e0c",
+       "target": "",
+       "epoch": 0,
+       "retract_descendants": false,
+       "parent": "93f4ae8c71ec98835d52fff9ccdf8c8a9f611f198f5911c214dc2605674f8c88",
+       "author": "B",
+       "colony": "B",
+       "created_at": "2026-11-28T00:00:01Z",
+       "prev": "9b670d2826a421c7071d38c02e9c3e3f8232c4b22274b32f6a13504055c2f0c7",
+       "row_hash": "0709acb078a0ef0e3377717d7a19d54a964869624b585a0c82304680f14b4678",
+       "sig": "1e62d12b3eaef0120f88cd7db6f9af065869f3b358314c4055c7bd37f8f4d14958bc7bde8832bb04d30d3ef4de31e7c92f64e5fa3b5b33da30cc5f0383e72b0c"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

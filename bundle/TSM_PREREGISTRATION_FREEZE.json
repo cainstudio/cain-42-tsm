@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.tsm.freeze.v1",
+ "frozen_at": "2026-11-28T13:25:10Z",
+ "engine_sha256": {
+  "__init__.py": "847d4398b18d64819d90925fb51d5315c495cef7a172bf825cabfceba24f1e5d",
+  "domain.py": "e4bc0ac83771c337b0d712d38a1c13b8b72d8f4a69714c3e4cc7b36faa0197b2",
+  "memory.py": "c44466447d2467667da5306da491d2f2ab4a2921fe94ddf05de90acc2f0cf9c7",
+  "campaign.py": "48720b8109227f4b1a93b6cc155f02d80308108bc8a570601c1a47c6efea5d17",
+  "run.py": "c126b87f7211a9377a0e361f6f86cab368c485895914720ac6ff4138864690f3",
+  "verify_tsm_offline.py": "d319f385925392e84e8f0ffa9a7f27b56d481fce16bec21a9c90eba78ea29745"
+ },
+ "prereg_sha256": "96e90c97297acf153d41bbf87ab2d9667b64e5ed6bcfb3f9664eefbd84106f58",
+ "salts_sha256": "8110ffe7c67abcc79eda8be2e4b663d3149666d35119902992165cc91a749fab",
+ "commitment": "6b48689684b048a97b03482908364db0bb9b7e07f13a174324552c67034c1270",
+ "note": "fresh salts generated after the engine was final; no sealed result existed"
+}

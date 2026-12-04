@@ -1,0 +1,6 @@
+{
+ "salt1": "757d127f852cd12b7461765cbfac6f83d1f4e1255208d47720b7e3923fcda3e6",
+ "salt2": "fb0b0b34e968d52d87897d138af866d0711c5e95a021942d33a784e2c1311822",
+ "commitment": "6b48689684b048a97b03482908364db0bb9b7e07f13a174324552c67034c1270",
+ "rule": "committed before the sealed run; revealed in the bundle"
+}

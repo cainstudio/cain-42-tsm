@@ -1,0 +1,9 @@
+{
+ "schema": "cain42.tsm.deviations.v1",
+ "deviations": [],
+ "pre_freeze_only": [
+  "D1 the first campaign draft used a single tombstone with no epoch distinction; split into epoch 1 (hide) and epoch 3 (hide + retract descendants) before the freeze.",
+  "D2 the oracle arm initially kept duplicate records from both colonies; deduplicated before the freeze.",
+  "No sealed result existed at either point."
+ ]
+}
